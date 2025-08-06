@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Hello from '$lib/published/hello.svelte';
-  import Modal from '$lib/published/modal.svelte';
+  import Hello from '$lib/published/hello.wc.svelte';
+  import Modal from '$lib/published/modal.wc.svelte';
 </script>
 
 <div class="page">

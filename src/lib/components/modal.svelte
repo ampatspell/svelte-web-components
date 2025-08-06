@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { bridge } from '$lib/published/bridge.svelte';
+
   let { message, onDone }: { message: string; onDone: () => void } = $props();
 
   let el = $state<HTMLElement>();
@@ -13,7 +15,7 @@
 <!-- svelte-ignore a11y_click_events_have_key_events -->
 <div class="modal" bind:this={el} {onclick}>
   <div class="content">
-    <div class="message">{message}</div>
+    <div class="message">{message} {bridge.size.width}x{bridge.size.height}</div>
   </div>
 </div>
 
